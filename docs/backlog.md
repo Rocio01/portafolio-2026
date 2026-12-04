@@ -164,6 +164,19 @@ Added after planning: purposeful motion is part of v1 (see `docs/brief.md`).
 
 ---
 
+## After v1: new projects
+
+### 24. Strom project card `[content]` · 1 pt
+
+- [ ] Copy in `docs/content.md` (EN and ES), approved by Zulma before it goes into the code
+- [ ] Screenshot 1040×650 WebP in `public/projects/`
+- [ ] Entry first in `src/data/projects.ts`
+- [ ] No demo link until strom.com.co is live; no code link (private repo)
+- [ ] Test: the card renders with no links
+- [ ] Both languages, both themes, mobile checked, CI green
+
+---
+
 ## After v1 (not in scope now)
 
 - Case-study page per project

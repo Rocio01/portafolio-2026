@@ -29,6 +29,15 @@ describe("Projects", () => {
     expect(screen.queryByText(en.projects.soon)).not.toBeInTheDocument();
   });
 
+  it("shows the Strom card without demo or code links", () => {
+    render(<Projects locale="en" t={en} />);
+    const card = screen
+      .getByRole("heading", { name: "Strom S.A.S. website" })
+      .closest("article");
+    expect(card).not.toBeNull();
+    expect(within(card as HTMLElement).queryAllByRole("link")).toHaveLength(0);
+  });
+
   it("links the attention game's demo and public repository", () => {
     render(<Projects locale="en" t={en} />);
     expect(
