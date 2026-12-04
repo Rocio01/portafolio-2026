@@ -81,6 +81,18 @@ React · TypeScript · Next.js · TanStack Query · Zustand · Zod · Auth0 · T
 | code           | Code              | Código               |
 | soon           | Coming soon       | Próximamente         |
 
+### Strom S.A.S. website
+
+- Freelance client project. Strom allows showing it with its name. No demo link until strom.com.co moves to the new site; no code link (private repo).
+- Stack: Next.js · TypeScript · Tailwind CSS · Zod · Cloudflare Pages
+- Image: `/projects/strom.webp` (top of the Spanish home page, cropped from `strom-web/docs/screenshots/home-a-1440.png`, 1040×650 WebP)
+
+| Key   | EN                                                                                                                                                                                                                                   | ES                                                                                                                                                                                                                                                                       |
+| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| title | Strom S.A.S. website                                                                                                                                                                                                                 | Sitio web de Strom S.A.S.                                                                                                                                                                                                                                                |
+| text  | A bilingual website for Strom S.A.S., an industrial automation company in Bogotá. A freelance project I took from spec to deploy with AI-assisted development, with a contact form, accessibility tests and Lighthouse checks in CI. | Un sitio web bilingüe para Strom S.A.S., una empresa de automatización industrial en Bogotá. Un proyecto freelance que llevé de la especificación al despliegue con desarrollo asistido por IA, con formulario de contacto, pruebas de accesibilidad y Lighthouse en CI. |
+| alt   | Home page of the Strom website in Spanish: a teal hero with the headline "Permítanos ser su mejor aliado." and a photo of industrial control equipment.                                                                              | Página de inicio del sitio de Strom en español: un encabezado verde azulado con el título "Permítanos ser su mejor aliado." y una foto de equipos de control industrial.                                                                                                 |
+
 ### Attention training game
 
 - Stack: Vite · React · TypeScript · Cloudflare Workers
